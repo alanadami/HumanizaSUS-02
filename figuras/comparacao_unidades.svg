@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="640" height="181" preserveAspectRatio="xMinYMin meet" viewBox="0 0 640 181" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="640" height="181"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-181)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0.0" y="3" width="310.0" height="174" rx="7" ry="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="18.0" y="155" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,310) scale(1,-1)">BAT  •  Alerta em exaustão</text>
+			<text x="18.0" y="140" style="font-family: Helvetica; font-size: 8px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,280) scale(1,-1)">Percentual das respostas válidas</text>
+			<path d="M 18,29 L 18,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="12.942499999999999" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">0%</text>
+			<path d="M 81.5,29 L 81.5,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="74.4965" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">25%</text>
+			<path d="M 145,29 L 145,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="137.9965" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">50%</text>
+			<path d="M 208.5,29 L 208.5,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="201.4965" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">75%</text>
+			<path d="M 272,29 L 272,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="263.0505" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">100%</text>
+			<text x="18.0" y="115" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,230) scale(1,-1)">Unidade A</text>
+			<rect x="18.0" y="103" width="59.76470588235294" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,41%,40%); fill-rule: evenodd;"/>
+			<text x="82.76470588235294" y="104" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,208) scale(1,-1)">4/17</text>
+			<text x="18.0" y="83" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,166) scale(1,-1)">Unidade B</text>
+			<rect x="18.0" y="71" width="44.8235294117647" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,41%,40%); fill-rule: evenodd;"/>
+			<text x="67.8235294117647" y="72" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,144) scale(1,-1)">3/17</text>
+			<text x="18.0" y="51" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,102) scale(1,-1)">Unidade C</text>
+			<rect x="18.0" y="39" width="95.25" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,41%,40%); fill-rule: evenodd;"/>
+			<text x="118.25" y="40" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,80) scale(1,-1)">6/16</text>
+			<rect x="330.0" y="3" width="310.0" height="174" rx="7" ry="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="348.0" y="155" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,310) scale(1,-1)">HADS-A  •  Sintomas prováveis</text>
+			<text x="348.0" y="140" style="font-family: Helvetica; font-size: 8px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,280) scale(1,-1)">Percentual das respostas válidas</text>
+			<path d="M 348,29 L 348,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="342.9425" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">0%</text>
+			<path d="M 411.5,29 L 411.5,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="404.4965" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">25%</text>
+			<path d="M 475,29 L 475,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="467.9965" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">50%</text>
+			<path d="M 538.5,29 L 538.5,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="531.4965" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">75%</text>
+			<path d="M 602,29 L 602,122 Z" style="stroke: rgb(84%,88%,92%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="593.0505" y="14" style="font-family: Helvetica; font-size: 7px;fill: rgb(28%,38%,46%); stroke:none;" transform="translate(0,28) scale(1,-1)">100%</text>
+			<text x="348.0" y="115" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,230) scale(1,-1)">Unidade A</text>
+			<rect x="348.0" y="103" width="119.52941176470586" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(33%,32%,60%); fill-rule: evenodd;"/>
+			<text x="472.52941176470586" y="104" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,208) scale(1,-1)">8/17</text>
+			<text x="348.0" y="83" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,166) scale(1,-1)">Unidade B</text>
+			<rect x="348.0" y="71" width="59.76470588235293" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(33%,32%,60%); fill-rule: evenodd;"/>
+			<text x="412.7647058823529" y="72" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,144) scale(1,-1)">4/17</text>
+			<text x="348.0" y="51" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,102) scale(1,-1)">Unidade C</text>
+			<rect x="348.0" y="39" width="47.625" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(33%,32%,60%); fill-rule: evenodd;"/>
+			<text x="400.625" y="40" style="font-family: Helvetica; font-size: 8px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,80) scale(1,-1)">3/16</text>
+		</g>
+	</g>
+</svg>
