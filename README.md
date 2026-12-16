@@ -1,54 +1,57 @@
 # Tecendo Cuidado
 
-**Ciência de dados aplicada ao acompanhamento preventivo da saúde no trabalho**
+**Análise de dados para o acompanhamento preventivo da saúde no trabalho**
 
-Este projeto transforma respostas de um questionário em indicadores de esgotamento ocupacional, ansiedade, depressão e hábitos de vida. A demonstração usa **50 respostas integralmente fictícias** em três unidades de trabalho. O objetivo é mostrar como uma equipe pode passar de uma planilha de respostas para uma análise rastreável, uma devolutiva individual e um relatório gerencial.
+O Tecendo Cuidado transforma respostas de um questionário em indicadores de esgotamento ocupacional, ansiedade, depressão e hábitos de vida. A demonstração usa **50 respostas fictícias** em três unidades de trabalho. O projeto mostra o caminho da planilha ao relatório, com regras de cálculo que podem ser conferidas e reaplicadas.
 
-[Notebook de análise](eda_portfolio.ipynb) · [Relatório geral](relatorios/relatorio_geral_das_unidades.pdf) · [Devolutiva A](relatorios/devolutiva_individual_unidade_a.pdf) · [Devolutiva B](relatorios/devolutiva_individual_unidade_b.pdf) · [Base sintética](dados/respostas_sinteticas.xlsx)
+[Notebook da análise](eda_portfolio.ipynb) · [Relatório das três unidades](relatorios/relatorio_geral_das_unidades.pdf) · [Devolutiva individual da unidade A](relatorios/devolutiva_individual_unidade_a.pdf) · [Devolutiva individual da unidade B](relatorios/devolutiva_individual_unidade_b.pdf) · [Planilha de respostas fictícias](dados/respostas_sinteticas.xlsx)
 
 ## O que a simulação mostra
 
-![Comparação das três unidades para alerta em exaustão e faixa de sintomas prováveis na HADS-A. Cada barra informa a contagem sobre o total de respostas válidas.](figuras/comparacao_unidades.svg)
+![Comparação das três unidades quanto ao alerta de exaustão e à faixa de sintomas prováveis de ansiedade. Cada barra mostra quantas respostas ficaram na faixa e quantas foram consideradas no cálculo.](figuras/comparacao_unidades.svg)
 
-- **A pergunta muda conforme o indicador.** A unidade C teve a maior proporção de alerta na dimensão de exaustão, com **6 de 16** respostas. A unidade A teve a maior proporção na faixa de sintomas prováveis da HADS-A, com **8 de 17**. Em uma aplicação real, esses recortes poderiam orientar conversas diferentes sobre organização do trabalho e acesso a acolhimento.
-- **As dimensões ajudam a escolher um tema para investigar.** O IGHV médio foi **2,51 de 5**. A dimensão Comportamentos de saúde teve a menor média geral, **2,33 de 5**, seguida por Movimento e atividade física, **2,43 de 5**. Essa abertura ajuda a equipe a decidir sobre quais hábitos ouvir os trabalhadores.
-- **Contagem e denominador dão escala à diferença.** Com 16 ou 17 registros por unidade, uma única resposta muda a proporção em cerca de 6 pontos percentuais. Por isso, os relatórios mostram quantidades junto aos percentuais, e o notebook apresenta a mediana e os quartis ao lado da média.
+- **Exaustão e ansiedade apontam para perguntas diferentes.** A unidade C teve a maior proporção de respostas na faixa de alerta em exaustão (**6 de 16**). A unidade A teve a maior proporção na faixa de sintomas prováveis de ansiedade, medida pela HADS-A (**8 de 17**). Em uma aplicação real, o primeiro resultado poderia orientar uma conversa sobre carga de trabalho e pausas. O segundo poderia ajudar a investigar o acesso a acolhimento.
+- **O resultado geral de hábitos de vida pode ser detalhado por tema.** O Indicador Geral de Hábitos de Vida (IGHV) teve média de **2,51 de 5**. As menores médias foram em Comportamentos de saúde (**2,33 de 5**) e Movimento e atividade física (**2,43 de 5**). Olhar essas dimensões ajuda a escolher quais hábitos e barreiras discutir com os trabalhadores.
+- **Uma resposta faz diferença.** Com 16 ou 17 respostas por unidade, uma só pode mudar o resultado em cerca de 6 pontos percentuais. Por isso, o relatório mostra a contagem junto ao percentual. O notebook também mostra a média, a mediana (o valor central) e o intervalo entre o primeiro e o terceiro quartil, que reúne a metade central dos resultados.
 
-As diferenças são ilustrativas. A base é simulada, a análise é descritiva e o desenho não permite atribuir causas. As faixas do questionário são de rastreamento preventivo e não estabelecem diagnóstico. Em uso real, a equipe responsável precisaria validar a metodologia, a devolutiva e as regras de proteção antes de divulgar dados, especialmente em grupos pequenos.
+Os resultados descrevem a simulação e ilustram como formular perguntas para investigar. As faixas servem ao rastreamento preventivo. Investigar causas ou fazer uma avaliação clínica exigiria informações e métodos próprios. Em uma aplicação real, a equipe responsável precisaria validar a metodologia, as devolutivas e as regras de proteção de dados antes da divulgação, especialmente para grupos pequenos.
 
 ## Como a análise funciona
 
-1. **Preparar a base.** A leitura confere os identificadores sintéticos, as unidades e os códigos dos itens. A auditoria conta respostas ausentes e inválidas. Nesta simulação, os 53 itens auditados, incluindo HAB06, estavam preenchidos e dentro do domínio em todos os registros. Os PDFs individuais usam apenas os identificadores de demonstração.
-2. **Converter alternativas em pontos.** Cada instrumento tem um dicionário explícito. A chave da HADS é específica por questão, e a HAB usa o rótulo da resposta mesmo quando há um prefixo numérico no Excel.
-3. **Calcular e classificar.** A classificação é feita por pessoa antes da agregação. Um item obrigatório para o cálculo, quando ausente ou desconhecido, impede o escore do grupo correspondente. Em Movimento, é preciso ter HAB06 e HAB09 válidos, além das respostas de frequência e duração quando aplicáveis. BAT geral e IGHV exigem a cobertura completa dos itens ou dimensões que os compõem. A outra subescala da HADS pode continuar válida.
-4. **Comparar recortes.** São calculados cobertura, média, mediana e quartis por unidade e no total. Os percentuais de faixa usam o número de registros válidos do indicador. O total geral é calculado sobre os registros individuais das três unidades.
+1. **Conferir a planilha.** A análise verifica se cada código fictício aparece uma única vez, se a unidade está identificada e se os códigos das perguntas correspondem ao questionário. As 53 perguntas verificadas, incluindo HAB06, tinham uma resposta prevista no questionário em cada um dos 50 registros. As devolutivas identificam cada participante pelo código fictício.
+2. **Atribuir pontos às respostas.** Uma tabela de pontuação indica quanto vale cada alternativa. Na HADS, essa tabela é específica para cada pergunta. No HAB, a pontuação vem do texto da alternativa, mesmo quando a planilha traz um número antes desse texto.
+3. **Calcular os resultados individuais.** Se faltar uma resposta necessária ou se ela estiver fora das opções previstas, o indicador correspondente recebe a indicação **Dados insuficientes**. Os demais indicadores com respostas completas podem ser calculados normalmente. O BAT geral exige os 23 itens, e o IGHV exige as cinco dimensões.
+4. **Comparar as unidades.** Para cada indicador, o notebook mostra quantas pessoas tiveram pontuação calculada, além da média, da mediana e dos quartis. O percentual de cada faixa usa como base as pessoas com pontuação válida naquele indicador. O resultado geral é calculado a partir dos registros individuais das três unidades.
 
-| Instrumento | Cálculo | Como ler |
+| Instrumento | Como calculamos | Como interpretar |
 |---|---|---|
-| **BAT** | 23 itens de 0 a 5, organizados em cinco dimensões. A soma de cada dimensão é dividida pelo máximo teórico de 20 ou 35 e multiplicada por 100. O BAT geral usa os 23 itens, com máximo de 115. | Nas dimensões, abaixo de 50% exibe-se o escore. De 50% a 60%, inclusive, é ponto de atenção. Acima de 60%, ponto de alerta. O BAT geral apresenta apenas o percentual da escala. |
-| **HADS** | Sete itens ímpares para ansiedade (HADS-A) e sete pares para depressão (HADS-D). Cada item vale de 0 a 3 e cada subescala tem máximo de 21. | As faixas da adaptação usadas na demonstração são 0–7 (sintomas improváveis), 8–11 (possíveis) e 12–21 (prováveis). |
-| **HAB / IGHV** | 15 itens pontuáveis em cinco dimensões. Movimento é a média de HAB07, HAB08 e HAB09. Se HAB06 for Não, HAB07 e HAB08 valem zero. Se HAB06 for Sim e HAB07 for Nenhum dia, HAB08 vale zero. HAB09 mantém os pontos da resposta. O IGHV combina as cinco médias exatas com 20% de peso para cada uma. | Após arredondar para uma casa decimal com metade para cima, as faixas são 0,0–1,0; 1,1–2,0; 2,1–3,0; 3,1–4,0; e 4,1–5,0. Valores maiores indicam hábitos mais favoráveis no questionário. |
+| **BAT — Esgotamento ocupacional** | Os 23 itens valem de 0 a 5 e formam cinco dimensões. Em cada uma, dividimos a soma pelo máximo possível (20 ou 35 pontos) e multiplicamos por 100. Para o BAT geral, usamos os 23 itens e o máximo de 115 pontos. | Por dimensão, abaixo de 50% aparece apenas o percentual. De 50% a 60%, inclusive, é ponto de atenção. Acima de 60%, é ponto de alerta. O BAT geral apresenta apenas o percentual. |
+| **HADS — Ansiedade e depressão** | Os sete itens ímpares formam a pontuação de ansiedade (HADS-A). Os sete pares formam a de depressão (HADS-D). Cada item vale de 0 a 3 e cada pontuação pode chegar a 21. | A adaptação usa as mesmas faixas para as duas pontuações. De 0 a 7, sintomas improváveis. De 8 a 11, sintomas possíveis. De 12 a 21, sintomas prováveis. |
+| **HAB — Hábitos de vida e saúde** | Quinze itens recebem pontos e formam cinco dimensões. Cada dimensão é a média dos seus itens. O IGHV é a média das cinco dimensões antes do arredondamento, com peso de 20% para cada uma. | A escala vai de 0 a 5. Valores maiores representam hábitos mais favoráveis conforme o questionário. Após o arredondamento, as faixas são 0,0–1,0, 1,1–2,0, 2,1–3,0, 3,1–4,0 e 4,1–5,0. |
 
-As regras reproduzem a adaptação registrada no projeto Tecendo Cuidado. Para a HADS, a demonstração usa a chave v0.1 mantida pelo projeto a partir de `Escala_de_HAD1.pdf`. Para a HAB, usa a chave de `análise_HAB.pdf` com a regra revisada de Movimento. As alternativas e as fórmulas aplicadas estão em [analise.py](analise.py). Os itens qualitativos HAB17–HAB18 e a pergunta aberta opcional ficam fora dos escores.
+Na dimensão **Movimento e atividade física**, calculamos a média de HAB07 (dias de prática), HAB08 (duração) e HAB09 (tempo sentado). HAB06 indica se há prática. Se a resposta for **Não**, HAB07 e HAB08 recebem zero. Se for **Sim** e a pessoa responder **Nenhum dia** em HAB07, HAB08 recebe zero. HAB09 mantém os pontos da resposta. Para classificar as pontuações do HAB, arredondamos para uma casa decimal, com metade para cima. Por exemplo, 4,05 vira 4,1.
+
+As chaves de pontuação indicam quantos pontos vale cada alternativa de resposta. Para a HADS, usamos a chave registrada no projeto com base em `Escala_de_HAD1.pdf`. Para o HAB, usamos a chave de `análise_HAB.pdf`. Os itens HAB17 e HAB18 e a pergunta aberta opcional são usados apenas como informações qualitativas. As tabelas de pontuação e as fórmulas estão em [analise.py](analise.py).
 
 ## O que o projeto demonstra
 
-- **Preparação e controle de qualidade:** validação de domínios, unicidade, cobertura e conciliação de denominadores.
-- **Análise exploratória:** comparação entre unidades, leitura da dispersão e distribuição dos escores pelas faixas do questionário.
-- **Reprodutibilidade:** funções de pontuação compartilhadas entre o notebook e os PDFs, com verificações de limites, arredondamento e dados insuficientes no notebook.
-- **Comunicação:** resumo para gestores, visualizações com contagens e exemplos de devolutivas individuais. Para a demonstração, foi selecionado o menor identificador sintético de cada uma das unidades A e B.
+- **Controle de qualidade.** Conferimos se cada participante aparece uma única vez e se as respostas correspondem às alternativas do questionário. Também verificamos se a soma das pessoas em cada faixa, mais os casos sem pontuação, bate com o total de respostas da unidade.
+- **Análise exploratória.** Comparação das unidades pela média, pela variação dos resultados e pela contagem de respostas em cada faixa.
+- **Reprodução da análise.** O notebook e o script dos relatórios usam o mesmo código de pontuação. Assim, é possível refazer os cálculos a partir da planilha e obter os mesmos resultados.
+- **Verificação das regras de cálculo.** O notebook testa, por exemplo, se a HADS muda de faixa ao passar de 7 para 8 pontos, se 4,05 arredonda para 4,1 no HAB e se uma resposta inválida de ansiedade impede o cálculo da HADS-A enquanto a HADS-D continua disponível quando suas respostas estão completas.
+- **Comunicação dos resultados.** O relatório geral compara as unidades e mostra as contagens junto aos percentuais. As devolutivas mostram como apresentar os resultados de uma pessoa. Para montar os dois exemplos, foi escolhido o menor código fictício de cada uma das unidades A e B.
 
 ## Projeto relacionado
 
-**HumanizaSUS** aborda o diagnóstico de humanização em unidades de saúde. O **Tecendo Cuidado** explora o bem-estar dos trabalhadores da saúde por meio de indicadores de esgotamento ocupacional, ansiedade, depressão e hábitos de vida. [HumanizaSUS no GitHub](https://github.com/alanadami/humanizaSus)
+O **HumanizaSUS** analisa a humanização nas unidades de saúde. O **Tecendo Cuidado** complementa esse trabalho com um olhar para o bem-estar dos profissionais que atuam nessas unidades. [HumanizaSUS no GitHub](https://github.com/alanadami/humanizaSus)
 
 ## Reproduzir localmente
 
-Na raiz desta pasta, com Python 3.14 e um ambiente virtual ativo:
+Use Python 3.14. Com um ambiente virtual ativo, execute os comandos na pasta que contém este README.
 
 ```bash
 python -m pip install -r requirements.txt
 python gerar_relatorios.py
 ```
 
-No VS Code, abra `eda_portfolio.ipynb`, selecione o mesmo ambiente como kernel e execute todas as células. O notebook contém as saídas da análise, e o script recria os três PDFs em `relatorios/` e a figura em `figuras/`.
+O script recria os três PDFs na pasta `relatorios/` e o gráfico em `figuras/`. Para refazer a análise no VS Code, abra `eda_portfolio.ipynb`, selecione o mesmo ambiente Python para executar o notebook e rode todas as células. O notebook já inclui os resultados da execução para consulta.
